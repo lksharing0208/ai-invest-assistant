@@ -88,3 +88,9 @@ python scripts/build_chatgpt_plugin.py
 - 纯投资研究仍以本 Agent 的金融数据、来源、时点和风险证据为准，不创建重复研发任务状态。
 - 涉及代码仓库、Specs、Skills、设计审查或多仓实施的工程任务，统一使用 [ai-software-workbench 接力规范](https://github.com/lksharing0208/ai-software-workbench/blob/main/docs/网页端与客户端协同接力规范.md)，由对应编排仓库维护唯一 ACTIVE_TASK。
 - 本仓库不复制工作台 handoffs 状态；不同客户端之间不得假定共享会话、文件系统或未提交改动。
+
+## 网页端与客户端协作补充
+
+- 涉及本仓库 Agent/Skills、配置、策略模板或跨仓库代码交付时，使用 [ai-software-workbench 接力实操手册](https://github.com/lksharing0208/ai-software-workbench/blob/main/docs/网页端与客户端接力实操手册.md)。
+- 本仓库不维护 ACTIVE_TASK；由具体工程项目的编排仓库维护唯一状态。纯投资研究不创建研发任务状态。
+- 网页端与桌面端不共享默认文件系统；必须传递真实提交 SHA、Diff、来源/时点、验证证据和未决项。实际模型身份未核验时不得宣称独立 Review。
