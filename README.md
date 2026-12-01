@@ -1,6 +1,6 @@
 # AI 金融助手（ai-invest-assistant）
 
-统一 Agent + 16 个金融 Skills 的 AI 金融助手项目，基于 `ai-rd-assistant` 的统一 Agent 源定义、低 Token 编排和多平台 Adapter 规范。
+统一 Agent + 16 个金融 Skills 的 AI 金融助手项目，采用统一 Agent 源定义、低 Token 编排和多平台 Adapter 规范；跨客户端研发协作遵循 ai-software-workbench 统一接力协议。
 
 ## 项目目标
 
@@ -81,3 +81,10 @@ python scripts/build_chatgpt_plugin.py
 - 策略模板默认 disabled；不预设交易阈值、风控比例或收益承诺。
 
 详细设计见 `docs/SKILL-DESIGN.md`、`docs/FINANCIAL-DATA-STANDARD.md`、`docs/INVESTMENT-RISK-STANDARD.md`、`docs/STRATEGY-ENGINEERING.md` 和 `docs/IMPLEMENTATION-ROADMAP.md`。
+
+
+## 跨客户端协作
+
+- 纯投资研究仍以本 Agent 的金融数据、来源、时点和风险证据为准，不创建重复研发任务状态。
+- 涉及代码仓库、Specs、Skills、设计审查或多仓实施的工程任务，统一使用 [ai-software-workbench 接力规范](https://github.com/lksharing0208/ai-software-workbench/blob/main/docs/网页端与客户端协同接力规范.md)，由对应编排仓库维护唯一 ACTIVE_TASK。
+- 本仓库不复制工作台 handoffs 状态；不同客户端之间不得假定共享会话、文件系统或未提交改动。
